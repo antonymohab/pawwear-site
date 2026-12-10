@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#f4e7d6"/>
+  <ellipse cx="200" cy="252" rx="110" ry="16" fill="#dcc6a8" opacity="0.7"/>
+  <!-- sleeves -->
+  <rect x="96" y="96" width="46" height="110" rx="23" fill="#24554a"/>
+  <rect x="258" y="96" width="46" height="110" rx="23" fill="#24554a"/>
+  <!-- body -->
+  <rect x="132" y="72" width="136" height="164" rx="34" fill="#2f6f5e"/>
+  <rect x="132" y="112" width="136" height="18" fill="#fdf8f1" opacity="0.9"/>
+  <rect x="132" y="152" width="136" height="18" fill="#fdf8f1" opacity="0.9"/>
+  <rect x="132" y="192" width="136" height="18" fill="#fdf8f1" opacity="0.9"/>
+  <rect x="132" y="204" width="136" height="32" rx="16" fill="#24554a"/>
+  <!-- collar -->
+  <ellipse cx="200" cy="74" rx="42" ry="16" fill="#24554a"/>
+  <ellipse cx="200" cy="74" rx="30" ry="10" fill="#f4e7d6"/>
+</svg>

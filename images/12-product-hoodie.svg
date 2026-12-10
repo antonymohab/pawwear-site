@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#f7e3e0"/>
+  <ellipse cx="200" cy="258" rx="106" ry="15" fill="#e3c4bf" opacity="0.85"/>
+
+  <!-- sleeves -->
+  <path d="M142 118 L110 178 Q105 189 116 194 L134 200 L158 138 Z" fill="#b56a68"/>
+  <path d="M258 118 L290 178 Q295 189 284 194 L266 200 L242 138 Z" fill="#b56a68"/>
+  <path d="M116 194 L110 178 L132 186 Z" fill="#a85f5d"/>
+  <path d="M284 194 L290 178 L268 186 Z" fill="#a85f5d"/>
+
+  <!-- body -->
+  <path d="M138 124 Q138 106 156 106 L244 106 Q262 106 262 124 L262 214 Q262 232 244 232 L156 232 Q138 232 138 214 Z" fill="#c97b78"/>
+
+  <!-- hood -->
+  <path d="M160 108 A40 40 0 0 1 240 108 Z" fill="#c97b78"/>
+  <path d="M172 108 A28 28 0 0 1 228 108 Z" fill="#a85f5d"/>
+
+  <!-- drawstrings -->
+  <path d="M188 110 L185 146" stroke="#fdf8f1" stroke-width="6" stroke-linecap="round"/>
+  <path d="M212 110 L215 146" stroke="#fdf8f1" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- pocket -->
+  <path d="M158 178 L242 178 L242 210 L158 210 Z" fill="#b56a68"/>
+  <path d="M158 178 L242 178" stroke="#a85f5d" stroke-width="4"/>
+
+  <!-- ribbed hem and cuffs -->
+  <rect x="138" y="214" width="124" height="20" rx="10" fill="#b56a68"/>
+</svg>

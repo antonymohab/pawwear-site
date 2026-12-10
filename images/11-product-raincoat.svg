@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#e4eee9"/>
+  <ellipse cx="200" cy="256" rx="112" ry="15" fill="#c3d6cd" opacity="0.8"/>
+
+  <!-- sleeves -->
+  <path d="M140 112 L106 176 Q101 187 112 192 L130 198 L154 132 Z" fill="#c2742f"/>
+  <path d="M260 112 L294 176 Q299 187 288 192 L270 198 L246 132 Z" fill="#c2742f"/>
+  <!-- cuffs -->
+  <path d="M112 192 L106 176 L128 184 Z" fill="#a95f26"/>
+  <path d="M288 192 L294 176 L272 184 Z" fill="#a95f26"/>
+
+  <!-- body -->
+  <path d="M136 118 Q136 100 154 100 L246 100 Q264 100 264 118 L278 230 Q280 244 266 244 L134 244 Q120 244 122 230 Z" fill="#d9853b"/>
+
+  <!-- hood -->
+  <path d="M158 102 A42 42 0 0 1 242 102 Z" fill="#c2742f"/>
+  <path d="M170 102 A30 30 0 0 1 230 102 Z" fill="#e6a35f"/>
+  <!-- collar -->
+  <rect x="152" y="98" width="96" height="14" rx="7" fill="#a95f26"/>
+
+  <!-- centre seam and buttons -->
+  <path d="M200 112 L200 232" stroke="#c2742f" stroke-width="3"/>
+  <circle cx="200" cy="132" r="5.5" fill="#fdf8f1"/>
+  <circle cx="200" cy="152" r="5.5" fill="#fdf8f1"/>
+
+  <!-- belt -->
+  <rect x="124" y="172" width="152" height="16" fill="#a95f26"/>
+  <rect x="188" y="168" width="24" height="24" rx="4" fill="#fdf8f1"/>
+  <rect x="194" y="174" width="12" height="12" rx="2" fill="#a95f26"/>
+
+  <!-- hem -->
+  <rect x="126" y="228" width="148" height="16" rx="6" fill="#a95f26"/>
+</svg>
